@@ -3,3 +3,11 @@ body {
   text-align: center;
   margin-top: 50px;
 }
+body {
+  background-color: #f0f8ff; /* light blue background */
+}
+
+h1 {
+  color: #ff6347; /* tomato colored heading */
+}
+
